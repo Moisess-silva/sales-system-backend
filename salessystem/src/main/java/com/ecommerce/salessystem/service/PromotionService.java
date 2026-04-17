@@ -2,8 +2,11 @@ package com.ecommerce.salessystem.service;
 
 import com.ecommerce.salessystem.dto.PromotionDTO;
 import com.ecommerce.salessystem.model.Promotion;
+import com.ecommerce.salessystem.repository.PromotionRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
+
+import java.util.List;
 
 @Service
 @RequiredArgsConstructor

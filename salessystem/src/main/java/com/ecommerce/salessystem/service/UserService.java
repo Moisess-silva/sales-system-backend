@@ -2,9 +2,12 @@ package com.ecommerce.salessystem.service;
 
 import com.ecommerce.salessystem.dto.UserDTO;
 import com.ecommerce.salessystem.model.User;
+import com.ecommerce.salessystem.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
+
+import java.util.List;
 
 @Service
 @RequiredArgsConstructor

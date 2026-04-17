@@ -2,8 +2,11 @@ package com.ecommerce.salessystem.service;
 
 import com.ecommerce.salessystem.dto.PurchaseDTO;
 import com.ecommerce.salessystem.model.Purchase;
+import com.ecommerce.salessystem.repository.PurchaseRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
+
+import java.util.List;
 
 @Service
 @RequiredArgsConstructor
