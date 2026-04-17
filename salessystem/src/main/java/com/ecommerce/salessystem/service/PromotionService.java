@@ -1,6 +1,7 @@
 package com.ecommerce.salessystem.service;
 
 import com.ecommerce.salessystem.dto.PromotionDTO;
+import com.ecommerce.salessystem.model.Promotion;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
