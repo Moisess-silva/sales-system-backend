@@ -11,4 +11,5 @@ public interface PromotionRepository extends MongoRepository<Promotion, String> 
 
     List<Promotion> findByTargetUserIdsContains(String userId);
 
+    List<Promotion> findByType(String mostBoughtType);
 }
