@@ -20,5 +20,6 @@ public class Promotion {
     private String productId;
     private String description;
     private double discount;
+    private String type;
     private List<String> targetUserIds;
 }

@@ -17,8 +17,9 @@ public class Purchase {
     @Id
     private String id;
 
-    private String productName;
-    private double price;
-    private LocalDate purchaseDate;
     private String customerId;
+    private String productName;
+    private String type;
+    private double price;
+    private LocalDate date;
 }
