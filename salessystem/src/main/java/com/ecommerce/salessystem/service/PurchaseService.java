@@ -19,7 +19,7 @@ public class PurchaseService {
 
         purchase.setProductName(dto.getProductName());
         purchase.setPrice(dto.getPrice());
-        purchase.setPurchaseDate(dto.getPurchaseDate());
+        purchase.setDate(dto.getPurchaseDate());
         purchase.setCustomerId(dto.getCustomerId());
 
         return repository.save(purchase);

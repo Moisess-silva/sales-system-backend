@@ -1,5 +1,6 @@
 package com.ecommerce.salessystem.service;
 
+import com.ecommerce.salessystem.dto.DiscountDTO;
 import com.ecommerce.salessystem.dto.ProductDTO;
 import com.ecommerce.salessystem.model.Product;
 import com.ecommerce.salessystem.repository.ProductRepository;
@@ -61,5 +62,21 @@ public class ProductService {
         }
 
         repository.saveAll(products);
+    }
+    public List<Product> applyDiscount(DiscountDTO dto) {
+
+        System.out.println("TYPE: " + dto.getType());
+        System.out.println("DISCOUNT: " + dto.getDiscount());
+
+        List<Product> products = repository.findByType(dto.getType());
+
+        System.out.println("PRODUCTS: " + products);
+
+        for (Product product : products) {
+            double newPrice = product.getPrice() * (1 - dto.getDiscount());
+            product.setPromotionalPrice(newPrice);
+        }
+
+        return repository.saveAll(products);
     }
 }
