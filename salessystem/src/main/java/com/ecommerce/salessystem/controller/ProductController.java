@@ -1,5 +1,6 @@
 package com.ecommerce.salessystem.controller;
 
+import com.ecommerce.salessystem.dto.DiscountDTO;
 import com.ecommerce.salessystem.dto.ProductDTO;
 import com.ecommerce.salessystem.model.Product;
 import com.ecommerce.salessystem.service.ProductService;
@@ -41,9 +42,9 @@ public class ProductController {
         service.delete(id);
     }
 
-    @PutMapping("/discount")
-    public void applyDiscount(@RequestParam String type,
-                              @RequestParam double discount) {
-        service.applyDiscountByType(type, discount);
+
+    @PutMapping("/discount-by-type")
+    public List<Product> applyDiscount(@RequestBody DiscountDTO dto) {
+        return service.applyDiscount(dto);
     }
 }

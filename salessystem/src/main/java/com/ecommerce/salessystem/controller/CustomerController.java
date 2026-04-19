@@ -2,6 +2,7 @@ package com.ecommerce.salessystem.controller;
 
 import com.ecommerce.salessystem.dto.CustomerDTO;
 import com.ecommerce.salessystem.model.Customer;
+import com.ecommerce.salessystem.model.Promotion;
 import com.ecommerce.salessystem.service.CustomerService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
@@ -24,4 +25,10 @@ public class CustomerController {
     public List<Customer> findAll() {
         return service.findAll();
     }
+
+    @GetMapping("/{id}/promotions")
+    public List<Promotion> getPromotions(@PathVariable String id) {
+        return service.getPersonalizedPromotions(id);
+    }
+
 }

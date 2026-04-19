@@ -19,9 +19,4 @@ public class PurchaseController {
     public Purchase create(@RequestBody PurchaseDTO dto) {
         return service.create(dto);
     }
-
-    @GetMapping
-    public List<Purchase> findAll() {
-        return service.findAll();
-    }
 }
